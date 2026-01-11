@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: url("../assests/loginBgPhoto.jpg") center/cover no-repeat;
+            z-index: -1;
+        }
+
+        .signup-box {
+            background-color: rgba(255, 255, 255, 0.75);
+            padding: 32px;
+            width: 360px;
+            border-radius: 14px;
+            text-align: center;
+        }
+
+        .signup-box h1 {
+            font-size: 26px;
+            color: #fc8019;
+            margin-bottom: 8px;
+        }
+
+        .signup-box h2 {
+            font-size: 22px;
+            margin: 12px 0;
+        }
+
+        .signup-box hr {
+            border: none;
+            height: 1px;
+            background-color: #ccc;
+            margin: 12px 0;
+        }
+
+        .signup-box input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        .signup-box button {
+            width: 100%;
+            padding: 12px;
+            background-color: #fc8019;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 12px;
+        }
+
+        .signup-box button:hover {
+            background-color: #e56b00;
+        }
+
+        .login-link {
+            margin-top: 14px;
+            font-size: 14px;
+        }
+
+        .login-link a {
+            color: #fc8019;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .signup-box {
+                width: 90%;
+                padding: 28px;
+            }
+
+            .signup-box h1 {
+                font-size: 24px;
+            }
+
+            .signup-box h2 {
+                font-size: 20px;
+            }
+
+            .signup-box input {
+                padding: 11px;
+                font-size: 14px;
+            }
+
+            .signup-box button {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .signup-box {
+                width: 94%;
+                padding: 22px;
+                border-radius: 10px;
+            }
+
+            .signup-box h1 {
+                font-size: 22px;
+            }
+
+            .signup-box h2 {
+                font-size: 18px;
+            }
+
+            .signup-box input {
+                padding: 10px;
+                font-size: 13px;
+            }
+
+            .signup-box button {
+                font-size: 14px;
+                padding: 10px;
+            }
+
+            .login-link {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="signup-box" >
+        <h1>Get Your Food Now</h1>
+        <hr>
+        <h2>Sign Up</h2>
+
+        <form id="signupForm">
+            <input type="text" placeholder="Full Name" id="username" required>
+            <input type="tel" placeholder="Phone Number" id="phoneNo" required>
+            <input type="email" placeholder="Email Address" id="email" required>
+            <input type="password" placeholder="Password" id="password" required>
+             <input type="password" placeholder="Confirm Password" id="conPassword" required><br>
+            <input type="text" placeholder="Address" id="address" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+
+        <p class="login-link">
+            Already have an account?
+            <a href="./loginPage.html">Log in</a>
+        </p>
+    </div>
+    <script src="../JS/signIn.js"></script>
+</body>
+
+</html>

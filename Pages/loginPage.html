@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: url("../assests/loginBgPhoto.jpg") center/cover no-repeat;
+            z-index: -1;
+        }
+
+        .login-box {
+            background-color: rgba(255, 255, 255, 0.75);
+            padding: 32px;
+            width: 360px;
+            border-radius: 14px;
+            text-align: center;
+        }
+
+        .login-box h1 {
+            font-size: 26px;
+            color: #fc8019;
+        }
+
+        .login-box h2 {
+            font-size: 22px;
+            margin: 12px 0;
+        }
+
+        .login-box hr {
+            border: none;
+            height: 1px;
+            background-color: #ccc;
+            margin: 12px 0;
+        }
+
+        .login-box input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        .login-box button {
+            width: 100%;
+            padding: 12px;
+            background-color: #fc8019;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 12px;
+        }
+
+        .signup-link {
+            margin-top: 14px;
+            font-size: 14px;
+        }
+
+        .signup-link a {
+            color: #fc8019;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .login-box {
+                width: 85%;
+                padding: 26px;
+            }
+
+            .login-box h1 {
+                font-size: 24px;
+            }
+
+            .login-box h2 {
+                font-size: 20px;
+            }
+
+            .login-box input {
+                padding: 11px;
+                font-size: 14px;
+            }
+
+            .login-box button {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .login-box {
+                width: 92%;
+                padding: 22px;
+            }
+
+            .login-box h1 {
+                font-size: 22px;
+            }
+
+            .login-box h2 {
+                font-size: 18px;
+            }
+
+            .login-box input {
+                padding: 10px;
+                font-size: 13px;
+            }
+
+            .login-box button {
+                font-size: 14px;
+                padding: 10px;
+            }
+
+            .signup-link {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-box" id="login-box">
+        <h1>Get Your Food Now</h1>
+        <hr>
+        <form action="#" id="login-box">
+        <h2>Login</h2>
+        <input type="text" placeholder="Phone number or Email" id="phEmail">
+        <input type="password" placeholder="Password" id="password">
+
+        <button>Login</button>
+
+        <p class="signup-link">
+            Don't have an account?
+            <a href="../Pages/signUpPage.html">Sign up</a>
+        </p>
+        </form>
+    </div>
+    <script src="../JS/login.js"></script>
+</body>
+
+</html>
